@@ -14,13 +14,13 @@ os
 shutil
 📸 Screenshots
 Main Window
-(Add your screenshot here)
+C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-12-10 140014.png
 
 Folder Selection
-(Add your screenshot here)
+C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-12-10 140025.png
 
 Organized Files
-(Add your screenshot here)
+C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-12-10 140048.png
 
 ▶️ How to Run
 Clone the repository:
